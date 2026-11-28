@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>STACK OR SLAY™ — Coming Soon</title>
+
+    <meta name="description" content="STACK OR SLAY. Four factions. Three actions. No mercy. Coming soon.">
+    <meta name="theme-color" content="#101012">
+
+    <style>
+        :root {
+            --background: #101012;
+            --foreground: #f2eee6;
+            --accent: #df4141;
+            --muted: #888888;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            min-height: 100dvh;
+            background: var(--background);
+            color: var(--foreground);
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            padding: 40px 24px;
+        }
+
+        header {
+            font-size: 11px;
+            letter-spacing: 5px;
+            color: var(--muted);
+            text-transform: uppercase;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 0;
+        }
+
+        h1 {
+            font-family: Impact, "Arial Black", sans-serif;
+            font-size: clamp(40px, 10vw, 110px);
+            font-weight: 900;
+            letter-spacing: -1px;
+            line-height: 1;
+        }
+
+        h1 span {
+            color: var(--accent);
+        }
+
+        h1 sup {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            vertical-align: top;
+            letter-spacing: 0;
+        }
+
+        .separator {
+            width: 60px;
+            height: 2px;
+            background: var(--accent);
+            margin: 35px auto;
+        }
+
+        .quote {
+            max-width: 650px;
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: clamp(20px, 3vw, 30px);
+            line-height: 1.6;
+        }
+
+        .tagline {
+            margin-top: 30px;
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            line-height: 2;
+        }
+
+        .coming-soon {
+            margin-top: 65px;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 6px;
+        }
+
+        .notice {
+            margin-top: 20px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .contact {
+            margin-top: 25px;
+        }
+
+        .contact a {
+            color: var(--foreground);
+            font-size: 14px;
+            text-decoration: none;
+            border-bottom: 1px solid #444;
+            padding-bottom: 4px;
+            transition: color 0.2s;
+        }
+
+        .contact a:hover {
+            color: var(--accent);
+        }
+
+        footer {
+            color: var(--muted);
+            font-size: 11px;
+            letter-spacing: 1px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 30px 20px;
+            }
+
+            .tagline {
+                font-size: 10px;
+                letter-spacing: 2px;
+            }
+
+            .coming-soon {
+                margin-top: 45px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        STACKORSLAY.COM
+    </header>
+
+    <main>
+
+        <h1>STACK <span>OR</span> SLAY<sup>™</sup></h1>
+
+        <div class="separator"></div>
+
+        <p class="quote">
+            “The art of war is knowing when to stack
+            and when to slay.”
+        </p>
+
+        <p class="tagline">
+            FOUR FACTIONS. THREE ACTIONS. NO MERCY.
+        </p>
+
+        <p class="coming-soon">
+            COMING SOON
+        </p>
+
+        <p class="notice">
+            This domain is privately owned and reserved.
+            <br>
+            More information coming soon.
+        </p>
+
+        <div class="contact">
+            <a href="mailto:stackorslay@gmail.com">
+                stackorslay@gmail.com
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        &copy; 2026 STACK OR SLAY.
+        All rights reserved.
+    </footer>
+
+</body>
+</html>
