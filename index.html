@@ -35,6 +35,10 @@
             padding: 0;
         }
 
+        [hidden] {
+            display: none !important;
+        }
+
         body {
             min-height: 100vh;
             min-height: 100dvh;
@@ -137,11 +141,44 @@
             color: var(--accent);
         }
 
+        /* NEWSLETTER */
+
+        .newsletter {
+            width: 100%;
+            max-width: 520px;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #292929;
+        }
+
+        .newsletter iframe {
+            display: block;
+            width: 100%;
+            height: 540px;
+            border: 0;
+            border-radius: 6px;
+            background: #151515;
+        }
+
         footer {
             color: var(--muted);
             font-size: 11px;
             letter-spacing: 1px;
             line-height: 1.8;
+        }
+
+        .footer-links {
+            margin-top: 12px;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: var(--foreground);
         }
 
         @media (max-width: 600px) {
@@ -156,6 +193,15 @@
 
             .coming-soon {
                 margin-top: 45px;
+            }
+
+            .newsletter {
+                margin-top: 35px;
+                padding-top: 20px;
+            }
+
+            .newsletter iframe {
+                height: 620px;
             }
         }
     </style>
@@ -200,12 +246,95 @@
             </a>
         </div>
 
+        <!-- NEWSLETTER -->
+
+        <section
+            id="newsletter"
+            class="newsletter"
+            aria-label="Newsletter"
+            hidden>
+
+            <iframe
+                id="newsletter-frame"
+                title="Stack or Slay Newsletter"
+                loading="lazy"
+                referrerpolicy="no-referrer">
+            </iframe>
+
+        </section>
+
     </main>
 
     <footer>
+
         &copy; 2026 STACK OR SLAY.
         All rights reserved.
+
+        <div
+            id="footer-links"
+            class="footer-links"
+            hidden>
+
+            <a href="/privacy.html">
+                Privacy Policy / Confidentialité
+            </a>
+
+        </div>
+
     </footer>
+
+
+    <script>
+
+        // =========================================
+        // STACK OR SLAY - WEBSITE CONFIGURATION
+        // =========================================
+
+        const CONFIG = {
+
+            NEWSLETTER_ACTIVE: false,
+
+            NEWSLETTER_URL: "",
+
+            PRIVACY_ACTIVE: false
+
+        };
+
+
+        // =========================================
+        // NEWSLETTER
+        // =========================================
+
+        if (
+            CONFIG.NEWSLETTER_ACTIVE === true &&
+            /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/
+                .test(CONFIG.NEWSLETTER_URL)
+        ) {
+
+            document.getElementById(
+                "newsletter-frame"
+            ).src = CONFIG.NEWSLETTER_URL;
+
+            document.getElementById(
+                "newsletter"
+            ).hidden = false;
+
+        }
+
+
+        // =========================================
+        // PRIVACY POLICY
+        // =========================================
+
+        if (CONFIG.PRIVACY_ACTIVE === true) {
+
+            document.getElementById(
+                "footer-links"
+            ).hidden = false;
+
+        }
+
+    </script>
 
 </body>
 </html>
